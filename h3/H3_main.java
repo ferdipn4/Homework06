@@ -14,7 +14,7 @@ public class H3_main {
             if (a[x] == value) {
                 countA++;
             }
-                
+            
         }
 
         for (int x = 0; x < b.length; x++) {

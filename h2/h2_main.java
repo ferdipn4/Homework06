@@ -15,7 +15,6 @@ public class h2_main {
         }
         return true;
     }
-
     public static void main(String[] args) {
 
     }
