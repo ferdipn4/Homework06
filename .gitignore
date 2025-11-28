@@ -1,0 +1,21 @@
+# Kompilierte Java Dateien
+*.class
+
+# Package Dateien
+*.jar
+*.war
+*.ear
+
+# IDE Dateien
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Build Verzeichnisse
+bin/
+build/
+target/
+out/
