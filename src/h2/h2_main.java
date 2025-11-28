@@ -1,3 +1,5 @@
+package h2;
+
 public class h2_main {
 
     public static boolean compareArrays (int c[], int d[]){
@@ -19,4 +21,3 @@ public class h2_main {
 
     }
 }
-
